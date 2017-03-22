@@ -1,5 +1,5 @@
-#Gale's Nim
+# Gale's Nim
 
-##Description
+## Description
 
-##Conjectures
+## Conjectures
